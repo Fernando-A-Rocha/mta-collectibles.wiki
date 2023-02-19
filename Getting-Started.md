@@ -8,11 +8,16 @@
 - Extract the `collectibles` folder from the `collectibles-version.zip` file you just downloaded to your server's `resources` directory
 - Use command `refresh` in your server console to load the resource then `start collectibles` to start it
 
-# Testing
+# Usage
+
+The default setup is the following:
+
+- All collectibles are defined in `collectibles.xml`.
+- All the customizable texts are defined in `strings.json`.
 
 The resource comes with some testing features enabled by default.
 
 - Use command `/bb` to teleport to the center of the map (Blueberry farm) where some demo collectibles are spawned.
 - Use command `/shop` to teleport inside an interior that contains a few more collectibles.
-- Explore the `collectibles editor` acessible by admins with command `/ceditor`
-- Try the remaining commands and settings defined in `settings_server.lua`
+
+Explore the `collectibles editor` acessible by admins with command `/ceditor` then try the remaining commands and settings defined in `settings_server.lua`.
