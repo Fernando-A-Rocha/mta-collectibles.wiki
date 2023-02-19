@@ -46,3 +46,5 @@ The resource comes with some testing features enabled by default.
 Explore the `collectibles editor` acessible by admins using `/ceditor`.
 
 Try the remaining commands and settings defined in [settings_server.lua](https://github.com/Fernando-A-Rocha/mta-collectibles/blob/main/collectibles/settings_server.lua).
+
+The resource comes with [a few example scripts](https://github.com/Fernando-A-Rocha/mta-collectibles/tree/main/collectibles/examples) which are enabled by default.
