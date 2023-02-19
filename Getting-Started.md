@@ -13,7 +13,7 @@
 The default setup is the following:
 
 - All collectibles are defined in [collectibles.xml](https://github.com/Fernando-A-Rocha/mta-collectibles/blob/main/collectibles/collectibles.xml).
-- All the customizable texts are defined in [strings.json](https://github.com/Fernando-A-Rocha/mta-collectibles/blob/main/collectibles/strings.json).
+- All customizable texts are defined in [strings.json](https://github.com/Fernando-A-Rocha/mta-collectibles/blob/main/collectibles/strings.json).
 
 The resource comes with some testing features enabled by default.
 
