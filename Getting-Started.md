@@ -5,7 +5,7 @@
 # Installation
 
 - Get the latest version: [mta-collectibles/releases/latest](https://github.com/Fernando-A-Rocha/mta-collectibles/releases/latest)
-- Extract the `collectibles` folder from the `collectibles-version.zip` file you just downloaded to your server's `resources` directory
+- Extract the contents of the `collectibles-version.zip` file you just downloaded to your server's `resources` directory inside a folder called `collectibles`
 - Use command `refresh` in your server console to load the resource then `start collectibles` to start it
 
 # Usage
