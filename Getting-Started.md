@@ -18,19 +18,19 @@ Picking a collectible is simple, just walk over it.
 There are two types (`target`) of collectibles:
 
 - Client collectibles
-    - Good to always have on the server to keep players entertained looking for collectibles
+    - Good to always have to keep players entertained looking for collectibles
     - Created on the client
     - Can be spawned when the client joins automatically (auto_load)
     - Can be respawned automatically after X amount of time
     - Can be toggled on/off by the client (toggle_command, toggle_keybind)
-    - Collection date is stored on the server permanently as account data
+    - Collection date is stored on the server permanently
 
 - Server collectibles
     - Useful for special server-wide events like Treasure Hunt or Easter-Egg Hunt
     - Created on the server
     - Can be spawned when the resource starts automatically (auto_load)
     - When collected, the pickup is destroyed and other players won't be able to collect it
-    - Count is stored on the server temporarily by account ID
+    - Count is stored on the server temporarily
     - Server admins are responsible for spawning and destroying these collectibles
     - Once all have been collected, server admins are responsible for respawning them (if desired)
 
